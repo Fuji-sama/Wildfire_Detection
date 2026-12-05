@@ -1,0 +1,22 @@
+{
+  "model": "IDEA-Research/grounding-dino-tiny",
+  "dataset": "/content/drive/MyDrive/RF_Project/02_Dataset/Fire/data",
+  "classes": {
+    "0": "smoke",
+    "1": "fire"
+  },
+  "train_images_available": 14122,
+  "validation_images_available": 3099,
+  "test_images_held_out": 4306,
+  "train_images_used": 1500,
+  "validation_images_used": 300,
+  "epochs": 2,
+  "learning_rate": 1e-05,
+  "weight_decay": 0.0001,
+  "gradient_accumulation_steps": 4,
+  "image_short_edge": 480,
+  "image_long_edge": 800,
+  "frozen_backbone_and_text_encoder": true,
+  "seed": 42,
+  "best_validation_loss": 0.8049451574952885
+}

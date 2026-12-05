@@ -1,0 +1,12 @@
+{
+  "methode": "HOG + OneVsRest LinearSVC",
+  "taille_image": [
+    96,
+    96
+  ],
+  "ordre_classes": [
+    "smoke",
+    "fire"
+  ],
+  "type": "classification multi-étiquette au niveau image; pas de localisation"
+}

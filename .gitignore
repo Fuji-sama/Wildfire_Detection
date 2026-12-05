@@ -1,0 +1,27 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large trained model weights
+*.pt
+*.pth
+*.joblib
+*.safetensors
+
+# Secrets and local environment settings
+.env
+.env.*
+
+# Dataset folders
+datasets/
+dataset/
+
+# Temporary files
+*.tmp
+*.log
